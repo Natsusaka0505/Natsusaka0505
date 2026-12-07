@@ -1,39 +1,142 @@
-<img align="right" alt="GIF" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjI3bnA1eXB0MzBqYXZxMmF5Z3QzNHc1NW81NzhvaXd2cmp3Mm1icSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="400" height="266" />
-I'm a recent graduate developer with a passion for becoming a full-stack engineer. Currently, I'm dedicated to honing my skills and achieving my goal. Open to collaboration opportunities, so please feel free to reach out!
-<br />
-<br />
 
-<span>
-<img src="https://komarev.com/ghpvc/?username=Natsusaka0505&style=flat"  height="25">
-<a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E6%A2%81-ab5665253//#gh-dark-mode-only">
-    <img src="https://img.shields.io/badge/LinkedIn-3572A5?style=for-the-badge&logo=linkedin&logoColor=white#gh-light-mode-only"
-        alt="Connect with me on LinkedIn" height="25" >
+# Hi, I'm Natsusaka 👋
+
+<img
+  align="right"
+  alt="GIF"
+  src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjI3bnA1eXB0MzBqYXZxMmF5Z3QzNHc1NW81NzhvaXd2cmp3Mm1icSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif"
+  width="320"
+/>
+
+**Full-stack Developer · Taiwan**
+
+I enjoy building software, exploring new technologies,
+and turning ideas into meaningful projects.
+
+Currently focused on backend development, software
+architecture, search engines, and AI applications.
+
+<a href="https://www.linkedin.com/in/%E6%AC%A3%E5%AE%87-%E6%A2%81-ab5665253/">
+  <img src="https://img.shields.io/badge/LinkedIn-3572A5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<img src="https://img.shields.io/github/followers/Natsusaka0505?style=social" height="25" />
-</span>
-<br /><br />
+<a href="https://natsusaka.dev">
+  <img src="https://img.shields.io/badge/Blog-282828?style=flat-square&logo=nextdotjs&logoColor=white" alt="Blog" />
+</a>
+<a href="https://github.com/Natsusaka0505">
+  <img src="https://img.shields.io/github/followers/Natsusaka0505?style=flat-square&logo=github&label=Followers" alt="GitHub Followers" />
+</a>
 
-Languages and Tools:
+<img src="https://komarev.com/ghpvc/?username=Natsusaka0505&style=flat-square&color=8ec07c&label=Profile+Views" alt="Profile Views" />
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Git_icon.svg/1024px-Git_icon.svg.png"></code>
-<code><img height="20" src="https://cdn3.iconfinder.com/data/icons/logos-and-brands-adobe/512/181_Java-512.png"></code>
-<code><img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Spring_Boot.svg/512px-Spring_Boot.svg.png"></code>
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg"></code>
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"></code>
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg"></code>
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"></code>
-<br />
+<br clear="right" />
 
-📈 My stats
+---
 
-<span >
-<img src="https://github-readme-stats.vercel.app/api?username=Natsusaka0505&show_icons=true&theme=gruvbox" alt="Natsusaka-tech" />
-<img src="https://leetcard.jacoblin.cool/Natsusaka" alt="Natsusaka-leetcode" />
-</span>
-<br />
+## About Me
+
+- 💻 Full-stack developer based in Taiwan.
+- 🌱 Currently exploring Go, Elasticsearch, and RAG.
+- 🏗️ Interested in software architecture and system design.
+- ⚙️ Passionate about automation and developer productivity.
+- 🎮 Interested in indie game development and 3D modeling.
+- 🕹️ Participated in Faust Game Jam 2026, developing a 2D Metroidvania game in 36 hours.
+- 🤝 Open to collaboration and interesting projects.
+
+---
+
+## Tech Stack
+
+### Languages
+
+[![Languages](https://skillicons.dev/icons?i=go,java,ts,js,py,cpp,cs,swift&theme=dark)](https://skillicons.dev)
+
+### Frontend
+
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,html,css,tailwind,bootstrap&theme=dark)](https://skillicons.dev)
+
+### Backend
+
+[![Backend](https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark)](https://skillicons.dev)
+
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=go&logoColor=white)
+
+### Database & Search
+
+[![Database](https://skillicons.dev/icons?i=postgres,mysql,redis,elasticsearch&theme=dark)](https://skillicons.dev)
+
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+### DevOps & Tools
+
+[![Tools](https://skillicons.dev/icons?i=docker,linux,nginx,git,github,cloudflare,vscode,idea,postman,vim&theme=dark&perline=10)](https://skillicons.dev)
+
+### Game Development
+
+[![Game Development](https://skillicons.dev/icons?i=unity,cs&theme=dark)](https://skillicons.dev)
+
+---
+
+## Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [Natsusaka-search](https://github.com/Natsusaka0505/Natsusaka-search) | Search engine and Retrieval-Augmented Generation (RAG) application | Go, Elasticsearch, PostgreSQL |
+| [Natsusaka-blog](https://natsusaka.dev) | Personal blog for technical articles, development notes, and creative projects | Next.js, MDX, Docker |
+| Tracklo | Project and task management system with interactive boards | Next.js, Redux |
+| [The Drowned Dream](https://github.com/Natsusaka0505/The-Drowned-Dream) | Lovecraftian underwater Metroidvania developed during Faust Game Jam 2026 | Unity, C# |
+
+---
+
+## Currently Exploring
+
+- Backend Engineering & System Design
+- Search Engines & Information Retrieval
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Local LLM Deployment
+- Indie Game Development
+- Embedded Systems & Firmware Development
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=Natsusaka0505&show_icons=true&theme=gruvbox&hide_border=true&bg_color=00000000&rank_icon=github"
+    alt="GitHub Stats"
+  />
+  <img
+    width="41%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natsusaka0505&layout=compact&theme=gruvbox&hide_border=true&bg_color=00000000&langs_count=8"
+    alt="Top Languages"
+  />
+</div>
+
+<div align="center">
+  <img
+    width="90%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Natsusaka0505&theme=gruvbox&hide_border=true&bg_color=00000000"
+    alt="Contribution Graph"
+  />
+</div>
+
+---
+
+## LeetCode
+
+<div align="center">
+  <a href="https://leetcode.com/u/Natsusaka/">
+    <img
+      src="https://leetcard.jacoblin.cool/Natsusaka?theme=dark&font=JetBrains%20Mono"
+      alt="LeetCode Stats"
+    />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub>Always learning, always building.</sub>
+</div>
