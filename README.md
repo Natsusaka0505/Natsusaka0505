@@ -103,24 +103,27 @@ architecture, search engines, and AI applications.
 
 <div align="center">
   <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Natsusaka0505&show_icons=true&theme=gruvbox&hide_border=true&bg_color=00000000&rank_icon=github"
+    width="45%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Natsusaka0505&theme=gruvbox"
     alt="GitHub Stats"
   />
   <img
-    width="41%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Natsusaka0505&layout=compact&theme=gruvbox&hide_border=true&bg_color=00000000&langs_count=8"
+    width="45%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Natsusaka0505&theme=gruvbox"
     alt="Top Languages"
   />
 </div>
 
 <div align="center">
   <img
-    width="90%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Natsusaka0505&theme=gruvbox&hide_border=true&bg_color=00000000"
+    width="91%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Natsusaka0505&theme=gruvbox"
     alt="Contribution Graph"
   />
 </div>
+
+---
+
 
 ---
 
